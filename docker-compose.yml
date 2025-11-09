@@ -8,7 +8,7 @@ services:
       - ./docker-compose.yml:/userdata/docker-compose/docker-compose.yml # Backup this docker compose file
       #- ./things-to-backup:/userdata/local-things-to-backup  # For local files to be backed up
       #- other-docker-volume:/userdata/docker-volume-to-backup # Example of backing up another docker volume
-      #- ./repos:/repos                # For locally stored backups
+      - ./repos:/repos                # For locally stored backups
       - ./rclone:/root/.config/rclone # Keep rclone config persistent for remote storage backends
       - data:/data
       - cache:/cache
